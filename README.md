@@ -45,7 +45,7 @@ You may choose any of the following:
 - Create your own dummy API
 - Mock the data locally inside the app
 - Use our public products endpoint:
-  [`https://core-sandbox.teleanjarmitraglobal.co.id/v1/products`](https://core-sandbox.teleanjarmitraglobal.co.id/v1/products)
+  [`https://core-sandbox.teleanjarmitraglobal.co.id/api/v1/products`](https://core-sandbox.teleanjarmitraglobal.co.id/v1/products)
 
 The products endpoint can be consumed without token or special headers.
 
